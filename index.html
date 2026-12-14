@@ -5,14 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anatolii Platonov - Resume</title>
-    <meta name="description" content="Anatolii Platonov's professional resume - Senior Cloud Platform Engineer, Senior Software Engineer">
+    <meta name="description" content="Anatolii Platonov's professional resume - Senior Software Engineer, Senior Cloud Platform Engineer">
     <meta name="author" content="Anatolii Platonov">
     <meta name="robots" content="index, follow">
 
     <!-- OpenGraph / Facebook -->
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Anatolii Platonov - Resume">
-    <meta property="og:description" content="Anatolii Platonov's professional resume - Senior Cloud Platform Engineer, Senior Software Engineer">
+    <meta property="og:description" content="Anatolii Platonov's professional resume - Senior Software Engineer, Senior Cloud Platform Engineer">
     <meta property="og:image" content="https://cv.platonoff.dev/avatar.jpeg">
     <meta property="og:url" content="https://cv.platonoff.dev">
     <meta property="og:logo" content="https://cv.platonoff.dev/avatar.jpeg">
@@ -22,7 +22,7 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Anatolii Platonov - Resume">
-    <meta name="twitter:description" content="Anatolii Platonov's professional resume - Senior Cloud Platform Engineer, Senior Software Engineer">
+    <meta name="twitter:description" content="Anatolii Platonov's professional resume - Senior Software Engineer, Senior Cloud Platform Engineer">
     <meta name="twitter:image" content="https://cv.platonoff.dev/avatar.jpeg">
 
     <!-- Favicon -->
@@ -44,15 +44,15 @@
             <header class="profile">
                 <img src="avatar.jpeg" alt="Photo of Anatolii Platonov" class="profile__avatar" width="192" height="192" loading="eager" itemprop="image">
                 <h1 class="profile__name" itemprop="name">Anatolii Platonov</h1>
-                <p class="profile__title" itemprop="jobTitle">Senior Cloud Platform Engineer · Senior Software Engineer</p>
+                <p class="profile__title" itemprop="jobTitle">Senior Software Engineer · Senior Cloud Platform Engineer</p>
             </header>
 
             <address class="contact" aria-label="Contact information">
                 <ul class="contact__list" role="list">
                     <li>
-                        <a href="mailto:platonoff.dev@gmail.com" class="contact__link" rel="noopener" aria-label="Send email to platonoff.dev@gmail.com" itemprop="email">
+                        <a href="mailto:anatolii@platonoff.dev" class="contact__link" rel="noopener" aria-label="Send email to anatolii@platonoff.dev" itemprop="email">
                             <i class="fas fa-envelope contact__icon" aria-hidden="true"></i>
-                            <span>platonoff.dev@gmail.com</span>
+                            <span>anatolii@platonoff.dev</span>
                         </a>
                     </li>
                     <li>
@@ -89,13 +89,29 @@
         <main class="resume__main">
             <section class="section" aria-labelledby="about-title">
                 <h2 id="about-title" class="section__title">About Me</h2>
-                <p class="content-text" itemprop="description">Accomplished Cloud Infrastructure Engineer with 5+ years building scalable cloud platforms and Kubernetes-based services. Deep expertise in serverless architectures (FaaS/CaaS), AI inference infrastructure, and high-performance distributed systems.
+                <p class="content-text" itemprop="description">Software engineer since 2018, now working on runtime isolation at CloudLinux. Previously built serverless compute (FaaS and CaaS), Kubernetes-based services and AI inference infrastructure at Gcore.
 </p>
             </section>
 
             <section class="section" aria-labelledby="experience-title">
                 <h2 id="experience-title" class="section__title">Experience</h2>
                 <div itemprop="hasOccupation" itemscope itemtype="https://schema.org/Occupation">
+                <article class="experience-item">
+                    <header class="experience-item__header">
+                        <h3 class="experience-item__title" itemprop="name">Senior Software Engineer</h3>
+                        <span class="experience-item__location">Tbilisi, Georgia (Remote)</span>
+                    </header>
+                    <div class="experience-item__meta">
+                        <p class="experience-item__company" itemprop="occupationLocation" itemscope itemtype="https://schema.org/Place">
+                            <span itemprop="name">CloudLinux</span>
+                        </p>
+                        <time class="experience-item__date">Nov 2025 — Present</time>
+                    </div>
+                    <ul class="highlights-list" itemprop="description">
+                        <li class="highlights-list__item">Worked on the core packages of Imunify, CloudLinux's security product for Linux servers.</li>
+                        <li class="highlights-list__item">Now own the design, infrastructure and operations of a project that uses workerd isolates to run customers' apps in isolation from each other when they share a machine.</li>
+                    </ul>
+                </article>
                 <article class="experience-item">
                     <header class="experience-item__header">
                         <h3 class="experience-item__title" itemprop="name">Senior Cloud Platform Engineer</h3>
@@ -105,7 +121,7 @@
                         <p class="experience-item__company" itemprop="occupationLocation" itemscope itemtype="https://schema.org/Place">
                             <span itemprop="name">Gcore</span>
                         </p>
-                        <time class="experience-item__date">Nov 2022 — Present</time>
+                        <time class="experience-item__date">Nov 2022 — Oct 2025</time>
                     </div>
                     <ul class="highlights-list" itemprop="description">
                         <li class="highlights-list__item">Designed and built serverless compute platform from ground up, including Function-as-a-Service (FaaS) and Container-as-a-Service (CaaS) offerings serving production workloads. Designed Kubernetes APIs (Custom Resources and Controllers) to make projects Kubernetes native.
