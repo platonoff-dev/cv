@@ -1,21 +1,33 @@
 author: Anatolii Platonov
 base_url: https://cv.platonoff.dev
 about: |
-  Accomplished Cloud Infrastructure Engineer with 5+ years building scalable cloud platforms and Kubernetes-based services. Deep expertise in serverless architectures (FaaS/CaaS), AI inference infrastructure, and high-performance distributed systems.
+  Software engineer since 2018, now working on runtime isolation at CloudLinux. Previously built serverless compute (FaaS and CaaS), Kubernetes-based services and AI inference infrastructure at Gcore.
 positions:
-- Senior Cloud Platform Engineer
 - Senior Software Engineer
+- Senior Cloud Platform Engineer
 location: Tbilisi, Georgia
 contacts:
-  email: platonoff.dev@gmail.com
+  email: anatolii@platonoff.dev
   github: platonoff-dev
   linkedin: platonoff-dev
 experience:
+- position: Senior Software Engineer
+  company: CloudLinux
+  location: Tbilisi, Georgia (Remote)
+  dates:
+    start: Nov 2025
+  highlights:
+  - Worked on the core packages of Imunify, CloudLinux's security product for Linux servers.
+  - Now own the design, infrastructure and operations of a project that uses workerd isolates to run customers' apps in isolation from each other when they share a machine.
+  techStack:
+  - Linux
+  - workerd
 - position: Senior Cloud Platform Engineer
   company: Gcore
   location: Tbilisi, Georgia (Remote)
   dates:
     start: Nov 2022
+    end: Oct 2025
   highlights:
   - >
     Designed and built serverless compute platform from ground up, including Function-as-a-Service (FaaS) and Container-as-a-Service (CaaS) offerings serving production workloads. Designed Kubernetes APIs (Custom Resources and Controllers) to make projects Kubernetes native.
